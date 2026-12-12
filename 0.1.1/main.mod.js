@@ -1,4 +1,4 @@
-import { PolyMod, MixinType, SettingType } from "https://cdn.polymodloader.com/cb/PolyTrackMods/PolyModLoader/0.6.3/PolyTypes.js";
+import { PolyMod, MixinType, SettingType } from "https://cdn.polymodloader.com/pml/PolyModLoader/0.6.3/PolyTypes.js";
 const TAS_BASE_DEFAULT = "https://taslb.jadestone.dev";
 const TAS_EDITOR_DEFAULT = "https://harryli1371.github.io/tas-editor";
 let CFG = null;
